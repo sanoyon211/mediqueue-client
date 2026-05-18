@@ -22,7 +22,7 @@ export default function RootLayout({ children }) {
       <body className={geistSans.className}>
         <Providers>
         <Navbar/>
-          <main className='container mx-auto'>
+          <main className='min-h-screen'>
             {children}
           </main>
         <Footer/>
